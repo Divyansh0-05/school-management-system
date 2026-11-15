@@ -6,7 +6,7 @@ A full-stack School Management System for administrators, teachers and guardians
 
 **Live demo:** https://school-management-system-three-murex.vercel.app
 **API docs (Swagger):** `https://school-management-api-iic4.onrender.com/api/docs` · **OpenAPI file:** [`docs/openapi.json`](docs/openapi.json)
-**Demo video:** `<VIDEO_URL>`
+**Demo video:** https://drive.google.com/file/d/1cBX5sz-MeyKVrEuwMrUuYY6wVfV2ef7w/view?usp=sharing
 
 > The API runs on a free Render instance and sleeps after inactivity. The first request can take 30–60 seconds; later requests are fast.
 
